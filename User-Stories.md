@@ -16,6 +16,10 @@
 
 ### Creating a New Post:
 1. As a registered user, I want to create a new post by providing a title and content.
+ * * When I'm logged in as a user on the /article page:
+* * * I want to be able to write the title and content for the post, and have it generated when I hit submit
+* * * * So that I can share my articles/writing with the community.
+
 2. I should be able to edit my post's title and content.
 3. I should be able to delete my post.
 
