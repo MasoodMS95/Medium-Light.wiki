@@ -22,13 +22,13 @@
 
 ### Editing a Post:
 * As a registered user, I want to edit a post by providing a title and content.
-   * When I'm logged in as a user on the <code>/article/:id</code> page
+   * When I'm logged in as a user on the <code>/article/:id</code> page:
         * I want to be able to write the title and content for the post I want to edit, and have it update when I hit submit.
            * So that I can share my updated articles/writing with the community.
 
 ### Deleting a Post:
 * As a registered user, I want to delete a post by navigating to its page and clicking delete.
-   * When I'm logged in as a user on the <code>/article/:id page</code>
+   * When I'm logged in as a user on the <code>/article/:id</code> page:
         * I want to be able to press a red delete button to delete the article.
            * So that I can stop sharing my articles/writing with the community.
 
