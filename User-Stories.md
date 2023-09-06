@@ -33,8 +33,16 @@
 2. I want to be able to see posts related to who I follow.
 3. I want to be able to unfollow users.
 
+### Voting
+1. As a logged-in user, I want to be able to upvote/downvote posts I like/dislike.
+2. I want to be able to upvote/downvote comments I like/dislike.
+
 ## Bonus Features:
 
 ### AWS
 1. As a logged-in user, I want to be able to upload an image directly instead of linking an image. 
 2. As a logged-in user, I want to see my uploaded image persist on my account.
+
+### Search
+1. As a logged-in user, I want to be able to search for articles by name.
+2. As a logged-in user, I want to be able to filter articles by topics.
