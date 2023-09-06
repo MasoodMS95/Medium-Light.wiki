@@ -33,11 +33,23 @@
            * So that I can stop sharing my articles/writing with the community.
 
 ## Feature: Comments
+### Creating a New Comment:
+*  As a registered user, I want to create a new comment to a post.
+   * When I'm logged in as a user on the <code>/article/:id</code> page:
+      * I want to be able to write a new comment for an article and for it to appear when I press submit
+         * So that I can share my thoughts on an article with the community.
 
-### Adding and Managing Comments:
-1. As a logged-in user, I want to be able to leave comments on posts to engage in discussions.
-2. I should be able to view and reply to existing comments on a post.
-3. After posting a comment, I want the ability to edit or delete my comment if needed.
+### Editing a Comment:
+* As a registered user, I want to edit a comment I have previously submitted.
+   * When I'm logged in as a user on the <code>/comment/:id</code> page:
+        * I want to be able to click on the comment I want to edit, and have it update when I hit submit.
+           * So that I can share my updated thoughts on an article with the community.
+
+### Deleting a Comment:
+* As a registered user, I want to delete a comment by navigating to its associated article.
+   * When I'm logged in as a user on the <code>/article/:id</code> page:
+        * I want to be able to press a red delete button under my comment to delete the article.
+           * So that I can stop sharing my articles/writing with the community.
 
 ## Future Features:
 
