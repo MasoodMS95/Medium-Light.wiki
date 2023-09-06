@@ -16,7 +16,7 @@
 
 ### Creating a New Post:
 *  As a registered user, I want to create a new post by providing a title and content.
-   * When I'm logged in as a user on the <code>/article</code> page:
+   * When I'm logged in as a user on any page, I want to be able to click a button and post a new article:
       * I want to be able to write the title and content for the post, and have it generated when I hit submit
          * So that I can share my articles/writing with the community.
 
