@@ -1,4 +1,4 @@
-# User Stories
+# MVP Feature List
 
 ## Feature: User
 
